@@ -17,7 +17,7 @@
 get_factd <- function(factd = sample(1:6, 1)) {
   valid_fact_id <- factd %in% c(1:6)
   if (!valid_fact_id) {
-    stop("factd must be between 1:6, we see ", factd)
+    cli::cli_abort("{.arg factd} must be between 1 and 6, not {.val {factd}}.")
   }
 
   # Who has the most entries ever

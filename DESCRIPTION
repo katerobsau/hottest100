@@ -47,6 +47,7 @@ Suggests:
     rmarkdown,
     stringr
 VignetteBuilder: knitr
-Imports: 
+Imports:
+    cli,
     dplyr,
     glue

@@ -47,7 +47,7 @@ Suggests:
     stringr
 VignetteBuilder: knitr
 Imports: 
+    cli,
     dplyr,
     glue
-    cli,
 Config/roxygen2/version: 8.1.2

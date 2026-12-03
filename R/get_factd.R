@@ -17,7 +17,7 @@
 get_factd <- function(factd = sample(1:6, 1)) {
   valid_fact_id <- factd %in% c(1:6)
   if (!valid_fact_id) {
-    stop("factd must be between 1:6, we see ", factd)
+    cli::cli_abort("{.arg factd} must be between 1 and 6, not {.val {factd}}.")
   }
 
   # Who has the most entries ever
@@ -28,9 +28,10 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{most_entries$artist} has the most entries ever in any countdown.
-                      They have appeared {most_entries$n} times!"
+    cli::cli_text(
+      "{.strong {most_entries$artist}} {?has/have} the most entries ever in
+      any countdown. They have appeared {.strong {unique(most_entries$n)}}
+      times!"
     )
   }
 
@@ -43,9 +44,10 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{most_entries_reg$artist} has the most entries ever in the hottest \\
-      100 yearly countdown. They have appeared {most_entries_reg$n} times!"
+    cli::cli_text(
+      "{.strong {most_entries_reg$artist}} {?has/have} the most entries ever
+      in the hottest 100 yearly countdown. They have appeared
+      {.strong {unique(most_entries_reg$n)}} times!"
     )
   }
 
@@ -58,9 +60,10 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{most_entries_top10$artist} has the most top 10 entries. \\
-      They have appeared {most_entries_top10$n} times across all countdowns!"
+    cli::cli_text(
+      "{.strong {most_entries_top10$artist}} {?has/have} the most top 10
+      entries. They have appeared {.strong {unique(most_entries_top10$n)}}
+      times across all countdowns!"
     )
   }
 
@@ -73,9 +76,10 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{most_entries_top10_reg$artist} has the most top 10 entries in the \\
-      yearly countdowns. They have appeared {most_entries_top10_reg$n} times!"
+    cli::cli_text(
+      "{.strong {most_entries_top10_reg$artist}} {?has/have} the most top 10
+      entries in the yearly countdowns. They have appeared
+      {.strong {unique(most_entries_top10_reg$n)}} times!"
     )
   }
 
@@ -87,10 +91,10 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{num_countdowns$artist} has appeared in largest number of past \\
-      countdowns. They have made appearances in {num_countdowns$n} \\
-      different countdowns!"
+    cli::cli_text(
+      "{.strong {num_countdowns$artist}} {?has/have} appeared in largest
+      number of past countdowns. They have made appearances in
+      {.strong {unique(num_countdowns$n)}} different countdowns!"
     )
   }
 
@@ -103,13 +107,12 @@ get_factd <- function(factd = sample(1:6, 1)) {
       dplyr::ungroup() |>
       dplyr::filter(n == max(n))
 
-    output_str <- glue::glue(
-      "{num_countdowns_reg$artist} has appeared in {num_countdowns_reg$n} \\
-      yearly countdowns. "
-    ) |>
-      glue::glue_collapse() |>
-      paste("That's higher than any other artist")
+    cli::cli_text(
+      "{.strong {num_countdowns_reg$artist}} {?has/have} appeared in
+      {.strong {unique(num_countdowns_reg$n)}} yearly countdowns. That's
+      higher than any other artist."
+    )
   }
 
-  print(output_str)
+  invisible(NULL)
 }

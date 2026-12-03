@@ -1,7 +1,7 @@
 #' Triple J Hottest 100 Polls
 #'
 #' A dataset with information about each Triple J Hottest 100 poll. Scraped
-#' on 22 Nov, 2025 from the official Triple J archive.
+#' on 3 Dec, 2026 from the official Triple J archive.
 #'
 #' @format A data.frame with one row per countdown, including variables such as:
 #' \describe{
@@ -47,7 +47,7 @@
 #' Triple J Hottest 100 Track Data
 #'
 #' A dataset containing track-level data from the Triple J Hottest 100.
-#'   Scraped on 22 Nov, 2025 from the official Triple J archive.
+#'   Scraped on 3 Dec, 2026 from the official Triple J archive.
 #'
 #' @format A data.frame with one row per track, including variables such as:
 #' \describe{

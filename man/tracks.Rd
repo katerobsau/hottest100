@@ -27,7 +27,7 @@ tracks
 }
 \description{
 A dataset containing track-level data from the Triple J Hottest 100.
-  Scraped on 22 Nov, 2025 from the official Triple J archive.
+  Scraped on 3 Dec, 2026 from the official Triple J archive.
 }
 \examples{
 library(dplyr)

@@ -6,7 +6,7 @@
 \alias{hottest100-package}
 \title{hottest100: Compendium of Triple J's Hottest 100 tracks}
 \description{
-This is a data package containing records from \url{https://www.abc.net.au/triplej/countdown/hottest100/australiansongs} in November 2025.
+This is a data package containing records from \url{https://www.abc.net.au/triplej/countdown/hottest100/australiansongs} in December 2026.
 }
 \seealso{
 Useful links:

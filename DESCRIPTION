@@ -31,14 +31,13 @@ Authors@R:
       person(given = "Margaret",
              family = "Colville",
              role = "aut"))
-Description: This is a data package containing records from <https://www.abc.net.au/triplej/countdown/hottest100/australiansongs> in November 2025.
+Description: This is a data package containing records from <https://www.abc.net.au/triplej/countdown/hottest100/australiansongs> in December 2026.
 URL: https://github.com/katerobsau/hottest100
 License: GPL-3
 Encoding: UTF-8
 LazyData: true
 Depends: 
     R (>= 4.1)
-RoxygenNote: 7.3.3
 Suggests: 
     forcats,
     ggplot2,
@@ -50,3 +49,4 @@ VignetteBuilder: knitr
 Imports: 
     dplyr,
     glue
+Config/roxygen2/version: 8.1.2

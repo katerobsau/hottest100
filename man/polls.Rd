@@ -24,7 +24,7 @@ polls
 }
 \description{
 A dataset with information about each Triple J Hottest 100 poll. Scraped
-on 22 Nov, 2025 from the official Triple J archive.
+on 3 Dec, 2026 from the official Triple J archive.
 }
 \examples{
 library(dplyr)

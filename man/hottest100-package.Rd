@@ -6,7 +6,7 @@
 \alias{hottest100-package}
 \title{hottest100: Compendium of Triple J's Hottest 100 tracks}
 \description{
-This is a data package containing records from \url{https://www.abc.net.au/triplej/countdown/hottest100/australiansongs} in November 2025.
+This is a data package containing records from \url{https://www.abc.net.au/triplej/countdown/hottest100/australiansongs} in December 2026.
 }
 \seealso{
 Useful links:
@@ -20,6 +20,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Kate Saunders \email{kate.saunders@monash.edu} (\href{https://orcid.org/0000-0002-1436-7802}{ORCID})
   \item Mitchell O'Hara-Wild \email{mail@mitchelloharawild.com} (\href{https://orcid.org/0000-0001-6729-7695}{ORCID})
   \item Cynthia A. Huang \email{cynthiahqy@gmail.com} (\href{https://orcid.org/0000-0002-9218-987X}{ORCID})
   \item Dianne Cook \email{visnut@gmail.com} (\href{https://orcid.org/0000-0002-3813-7155}{ORCID})

@@ -28,20 +28,23 @@ who_is_the_hottest <- function(year, special = NULL) {
       cli::cli_abort("Sorry, the {year} countdown isn't in this dataset.")
     }
 
-    output_str <- glue::glue(
-      "In {year}, {countdown_winner$artist} was the hottest!"
+    cli::cli_text(
+      "In {.strong {year}}, {.strong {countdown_winner$artist}} was the
+      hottest!"
     )
   } else {
     countdown_winner <- tracks |>
       dplyr::filter(pollyear == year & position == 1 & alltime == TRUE)
 
-    output_str <- glue::glue(
-      "For the special countdown in {year} - {countdown_winner$artist} was \\
-      the hottest!"
+    if (nrow(countdown_winner) == 0) {
+      cli::cli_abort("Sorry, there's no special countdown for {year}.")
+    }
+
+    cli::cli_text(
+      "For the special countdown in {.strong {year}} -
+      {.strong {countdown_winner$artist}} was the hottest!"
     )
   }
-
-  print(output_str)
 
   invisible(NULL)
 }

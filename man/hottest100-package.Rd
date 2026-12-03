@@ -20,6 +20,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Kate Saunders \email{kate.saunders@monash.edu} (\href{https://orcid.org/0000-0002-1436-7802}{ORCID})
   \item Mitchell O'Hara-Wild \email{mail@mitchelloharawild.com} (\href{https://orcid.org/0000-0001-6729-7695}{ORCID})
   \item Cynthia A. Huang \email{cynthiahqy@gmail.com} (\href{https://orcid.org/0000-0002-9218-987X}{ORCID})
   \item Dianne Cook \email{visnut@gmail.com} (\href{https://orcid.org/0000-0002-3813-7155}{ORCID})

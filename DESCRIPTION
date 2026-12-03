@@ -38,7 +38,6 @@ Encoding: UTF-8
 LazyData: true
 Depends: 
     R (>= 4.1)
-RoxygenNote: 7.3.3
 Suggests: 
     forcats,
     ggplot2,
@@ -47,6 +46,7 @@ Suggests:
     rmarkdown,
     stringr
 VignetteBuilder: knitr
-Imports: 
-    dplyr,
-    glue
+Imports:
+    cli,
+    dplyr
+Config/roxygen2/version: 8.1.2
